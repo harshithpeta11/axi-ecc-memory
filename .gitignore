@@ -1,0 +1,7 @@
+build/
+vivado/
+reports/
+.Xil/
+*.jou
+*.log
+coverage.dat
